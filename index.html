@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pokemon Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Pokemon Finder</h1>
+
+    <p>Search and build your Pokemon collection</p>
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter Pokemon name or ID">
+
+        <button id="searchBtn">Search</button>
+
+    </div>
+
+    <div class="actions">
+
+        <button id="sortBtn">Sort by Name</button>
+
+        <button id="clearBtn">Clear All</button>
+
+    </div>
+
+    <p id="message"></p>
+
+    <h3 id="counter">Total Pokemon: 0</h3>
+
+    <div id="pokemonList"></div>
+
+    <footer>
+        Developed by Faris Bakriya
+    </footer>
+
+</body>
+</html>
