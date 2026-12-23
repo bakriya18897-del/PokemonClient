@@ -93,6 +93,21 @@ function searchPokemon() {
             pokemons.push(pokemon);
 
             console.table(pokemons);
+            data.types.forEach(t => {
+
+    const type = t.type.name;
+
+    if (type === "water") {
+        console.log("%c" + type, "color: blue");
+    }
+    else if (type === "fire") {
+        console.log("%c" + type, "color: orange");
+    }
+    else {
+        console.log(type);
+    }
+
+});
 
             // Save and display
             savePokemons();
